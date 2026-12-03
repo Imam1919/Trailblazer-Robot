@@ -1,0 +1,13 @@
+# Trailblazer robot: stable device names
+# Install:  sudo cp 99-trailblazer.rules /etc/udev/rules.d/
+#           sudo udevadm control --reload-rules && sudo udevadm trigger
+# Check your IDs with `lsusb` and adjust if needed.
+
+# SLAMTEC RPLiDAR C1 (CP210x USB-UART bridge) -> /dev/lidar
+KERNEL=="ttyUSB*", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE:="0666", SYMLINK+="lidar"
+
+# Arduino Uno (original board) -> /dev/arduino
+KERNEL=="ttyACM*", ATTRS{idVendor}=="2341", ATTRS{idProduct}=="0043", MODE:="0666", SYMLINK+="arduino"
+
+# Arduino Uno clone with CH340 chip -> /dev/arduino
+KERNEL=="ttyUSB*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", MODE:="0666", SYMLINK+="arduino"
