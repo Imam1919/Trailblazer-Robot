@@ -1,9 +1,5 @@
 # Trailblazer: Load-Carrying Robot with Object Tracking and Obstacle Avoidance
 
-> Final Year Project (FYP2), Bachelor of Computer Engineering (Hons)
-> School of Engineering and Computing, MILA University, Malaysia, 2025/2026
-> **Author:** Imam Mohammed Elimam Ahamed · **Supervisor:** Ir. Chong Peng Lean
-
 Trailblazer is a load-carrying robot I built on top of an electric scooter. It can:
 
 - **follow a target** (a QR code) using a camera and OpenCV,
